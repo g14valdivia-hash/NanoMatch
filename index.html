@@ -28,7 +28,7 @@ const questions=[
 {q:'¿Qué pregunta se parece más a tu forma de pensar?',a:['¿Cómo puedo aprovechar lo que hace la naturaleza?','¿Cómo puedo hacer esta transformación más eficiente?','¿Por qué cambia su comportamiento a escala nanométrica?','¿Cómo puedo construirlo y lograr que funcione?','¿Puedo predecirlo antes de realizar un experimento?']}
 ];
 // Activar únicamente después de aprobar el aviso y probar el servidor.
-const REGISTRATION = { enabled: false, endpoint: 'https://script.google.com/macros/s/AKfycbzQIdH4q-e15Alz5s98sgPWSlYED_fkOZVMLd4wgHxjAt5XRQoPGh-Dbiy3vZe5i_DmrA/exec', privacyVersion: 'borrador-2026-11-27' };
+const REGISTRATION = { enabled: true, endpoint: 'https://script.google.com/macros/s/AKfycbzQIdH4q-e15Alz5s98sgPWSlYED_fkOZVMLd4wgHxjAt5XRQoPGh-Dbiy3vZe5i_DmrA/exec', privacyVersion: 'borrador-2026-11-27' };
 const CONTACT = 'g14_valdivia@ens.cnyn.unam.mx';
 const app=document.querySelector('#app');let step=0,answers=[],orders=[];
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
